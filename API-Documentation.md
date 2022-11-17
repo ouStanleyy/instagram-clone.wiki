@@ -53,7 +53,7 @@ Returns the information about the current user that is logged in.
 - Request
 
   - Method: GET
-  - URL: /api/session
+  - URL: /api/auth
   - Body: none
 
 - Successful Response
@@ -86,7 +86,7 @@ information.
 - Request
 
   - Method: POST
-  - URL: /api/session/login
+  - URL: /api/auth/login
   - Headers:
     - Content-Type: application/json
   - Body:
