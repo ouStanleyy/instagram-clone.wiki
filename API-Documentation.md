@@ -89,7 +89,8 @@ information.
   - URL: /api/auth/login
   - Headers:
     - Content-Type: application/json
-  - Body: Credential can be email or username
+  - Body:
+    - Credential can be email or username
 
     ```json
     {
