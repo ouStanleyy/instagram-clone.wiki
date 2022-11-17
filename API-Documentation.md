@@ -2,8 +2,7 @@
 
 ## Database Schema Design
 
-![DB Schema]
-![Instagram Clone](https://user-images.githubusercontent.com/90014250/202534956-fb67e4d5-7a47-4937-8d6f-c6695871eb5d.png)
+![DB Schema](https://user-images.githubusercontent.com/90014250/202534956-fb67e4d5-7a47-4937-8d6f-c6695871eb5d.png)
 
 
 ## API Documentation
