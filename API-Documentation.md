@@ -222,8 +222,7 @@ user's information.
       "id": 1,
       "full_name": "John Smith",
       "username": "JSmith",
-      "email": "john.smith@gmail.com",
-      "token": ""
+      "email": "john.smith@gmail.com"
     }
     ```
 
