@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-![DB Schema](link here!)
+![DB Schema](https://github.com/ouStanleyy/instagram-clone/files/10034708/Instagram.Clone.pdf)
+
 
 ## API Documentation
 
