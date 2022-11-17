@@ -93,12 +93,7 @@ information.
 
     ```json
     {
-      "email": "john.smith@gmail.com",
-      "password": "secret password"
-    }
-
-    {
-      "username": "JSmith",
+      "credential": "john.smith@gmail.com" || "JSmith",
       "password": "secret password"
     }
     ```
@@ -115,8 +110,7 @@ information.
       "id": 1,
       "full_name": "John Smith",
       "username": "JSmith",
-      "email": "john.smith@gmail.com",
-      "token": ""
+      "email": "john.smith@gmail.com"
     }
     ```
 
