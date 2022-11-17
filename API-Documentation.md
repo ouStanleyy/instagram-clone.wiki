@@ -89,11 +89,11 @@ information.
   - URL: /api/auth/login
   - Headers:
     - Content-Type: application/json
-  - Body:
+  - Body: Credential can be email or username
 
     ```json
     {
-      "credential": "john.smith@gmail.com" || "JSmith",
+      "credential": "john.smith@gmail.com",
       "password": "secret password"
     }
     ```
