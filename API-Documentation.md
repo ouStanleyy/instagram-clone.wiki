@@ -650,7 +650,8 @@ Gets and returns all Users.
         {
           "id": 1,
           "full_name": "John Smith",
-          "username": "JSmith"
+          "username": "JSmith",
+          "profile_picture": "image url"
         }
       ]
     }
