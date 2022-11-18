@@ -690,7 +690,8 @@ Gets and returns a user by id.
           "id": 1,
           "num_of_likes": 3,
           "num_of_comments": 6,
-          "preview_media": "image url"
+          "preview_media": "image url",
+          "is_verified": False
         }
       ]
     }
