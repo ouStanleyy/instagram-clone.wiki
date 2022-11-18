@@ -651,7 +651,8 @@ Gets and returns all Users.
           "id": 1,
           "full_name": "John Smith",
           "username": "JSmith",
-          "profile_picture": "image url"
+          "profile_picture": "image url",
+          "is_verified": False
         }
       ]
     }
@@ -690,8 +691,7 @@ Gets and returns a user by id.
           "id": 1,
           "num_of_likes": 3,
           "num_of_comments": 6,
-          "preview_media": "image url",
-          "is_verified": False
+          "preview_media": "image url"
         }
       ]
     }
