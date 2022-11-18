@@ -291,21 +291,17 @@ Returns all posts.
           "id": 1,
           "user_id": 1,
           "preview_media": {
-            "id": 1,
             "url": "image url",
-            "mediable_type": "image",
-            "mediable_id": 1
-          }
+          },
+          "num_of_media": 1
         },
         {
           "id": 2,
           "user_id": 2,
           "preview_media": {
-            "id": 2,
             "url": "video url",
-            "mediable_type": "video",
-            "mediable_id": 2
-          }
+          },
+          "num_of_media": 1
         }
       ]
     }
@@ -340,7 +336,7 @@ Returns all posts of Current User's following.
           "allow_comments": true,
           "location": "New York City",
           "created_at": "2021-11-19 20:39:36",
-          "updated_at": "2021-11-19 20:39:36",
+          "expires_at": Null,
           "num_of_comments": 12,
           "media": [
             {
@@ -691,7 +687,8 @@ Gets and returns a user by id.
           "id": 1,
           "num_of_likes": 3,
           "num_of_comments": 6,
-          "preview_media": "image url"
+          "preview_media": "image url",
+          "num_of_media": 2
         }
       ]
     }
