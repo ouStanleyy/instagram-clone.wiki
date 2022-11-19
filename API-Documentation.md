@@ -1027,6 +1027,212 @@ Deletes a comment of a post.
   }
   ```
 
+
+## Replies
+
+### Create a new Reply for a Comment specified by Id
+
+Creates and returns a new reply for a comment specified by id.
+
+- Require Authentication: true
+- Require Authorization: Post must belong to a Public User Profile or Current user is a follower of the user
+- Request
+
+  - Method: POST
+  - URL: /api/comments/\<int:comment_id>/replies
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "reply": "User 1's reply on Comment 1"
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "id": 1,
+    "user_id": 1,
+    "comment_id": 1,
+    "reply": "User 1's reply on Comment 1"
+  }
+  ```
+
+- Error response: Couldn't find a Comment with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Comment couldn't be found"
+    }
+    ```
+
+- Error Response: Body validation errors
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "errors": {
+        "reply": "Reply must be 2200 characters or less"
+      }
+    }
+    ```
+
+### Get all replies of a Comment specified by id
+
+Get all replies of a comment specified by its id
+
+- Require Authentication: true
+- Require Authorization: Post must belong to a Public User Profile or Current user is a follower of the user
+- Request
+
+  - Method: GET
+  - URL: /api/comments/\<int:comment_id>/replies
+  - Headers:
+    - Content-Type: application/json
+  - Body: None
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "Replies": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "comment_id": 1,
+        "reply": "User 1's reply on Comment 1"
+      }
+    ]
+  }
+  ```
+
+- Error response: Couldn't find a Comment with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Comment couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Edit a reply by Current User
+
+Edits a reply by id from current user.
+
+- Require Authentication: true
+- Require Authorization: Reply must belong to Current User
+- Request
+
+  - Method: PUT
+  - URL: /api/replies/:replyId
+  - Body:
+
+    ```json
+    {
+      "reply": "Editing a reply"
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "user_id": 1,
+      "comment_id": 1,
+      "reply": "Editing a reply"
+    }
+    ```
+
+- Error response: Couldn't find a reply with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Reply couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+- Error Response: Body validation errors
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "reply": "Reply must be 2200 characters or less"
+      }
+    }
+    ```
+
+## Delete a reply
+
+Deletes a reply of a comment.
+
+- Require Authentication: true
+- Require Authorization: User must be the owner of the post or the comment
+
+  - Method: DELETE
+  - URL: /api/replies/\<int:reply_id>
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "message": "Successfully deleted"
+  }
+  ```
+
+
 ## LIKES
 
 ### Get all Likes of a Post specified by id
