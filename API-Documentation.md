@@ -1208,7 +1208,7 @@ Edits a reply by id from current user.
     }
     ```
 
-## Delete a reply
+### Delete a reply
 
 Deletes a reply of a comment.
 
