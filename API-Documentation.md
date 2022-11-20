@@ -1359,7 +1359,7 @@ Deletes a like for a post specified by its id
 
 ## FOLLOWS
 
-## Get all Follows of a user specified by id
+### Get all Follows of a user specified by id
 
 Gets and returns all follows of a user specified by id.
 
@@ -1482,7 +1482,7 @@ Creates a follow between Current User and User specified by id.
 
     ```json
     {
-      "message": "Request already pending"
+      "message": "Request is already pending"
     }
     ```
 
@@ -1496,6 +1496,19 @@ Creates a follow between Current User and User specified by id.
     ```json
     {
       "message": "User is already a follower"
+    }
+    ```
+
+- Error response: Current User cannot follow self
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "User cannot follow self"
     }
     ```
 
