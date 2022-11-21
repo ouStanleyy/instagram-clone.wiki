@@ -336,20 +336,18 @@ Returns all posts of Current User's following.
           "allow_comments": true,
           "location": "New York City",
           "created_at": "2021-11-19 20:39:36",
-          "expires_at": Null,
+          "expires_at": null,
           "num_of_comments": 12,
           "media": [
             {
               "id": 1,
               "url": "image url",
-              "mediable_type": "image",
-              "mediable_id": 1
+              "post_id": 1
             },
             {
               "id": 2,
               "url": "video url",
-              "mediable_type": "video",
-              "mediable_id": 2
+              "post_id": 1
             }
           ],
           "likes": [
@@ -392,19 +390,16 @@ Returns the details of a post specified by its id.
       "allow_comments": true,
       "location": "New York City",
       "created_at": "2021-11-19 20:39:36",
-      "updated_at": "2021-11-19 20:39:36",
       "media": [
         {
           "id": 1,
           "url": "image url",
-          "mediable_type": "image",
-          "mediable_id": 1
+          "post_id": 1
         },
         {
           "id": 2,
           "url": "video url",
-          "mediable_type": "video",
-          "mediable_id": 2
+          "post_id": 1
         }
       ],
       "likes": [
@@ -484,20 +479,20 @@ Creates and returns a new post.
       "userId": 1,
       "caption": "Evening Tennis on the Water",
       "location": "Detroit",
+      "is_story" false,
       "show_like_count": true,
       "allow_comments": true,
       "media": [
         {
           "url": "image url",
-          "mediable_type": "image"
+          "post_id": 1
         },
         {
           "url": "video url",
-          "mediable_type": "video"
+          "post_id": 1
         }
       ],
-      "created_at": "2021-11-19 20:39:36",
-      "updated_at": "2021-11-19 20:39:36"
+      "created_at": "2021-11-19 20:39:36"
     }
     ```
 
