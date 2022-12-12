@@ -890,7 +890,7 @@ Creates and returns a new comment for a post specified by id.
 Get all comments of a post specified by its id
 
 - Require Authentication: true
-- Require Authorizatoin: Post must belong to a Public User Profile or Current user is a follower of the user
+- Require Authorization: Post must belong to a Public User Profile or Current user is a follower of the user
 - Request
 
   - Method: GET
@@ -930,71 +930,6 @@ Get all comments of a post specified by its id
     {
       "message": "Post couldn't be found",
       "statusCode": 404
-    }
-    ```
-
-### Edit a Comment of a Post by Current User
-
-Edits a comment of a post by id from current user.
-
-- Require Authentication: true
-- Require Authorization: Comment must belong to Current User
-- Request
-
-  - Method: PUT
-  - URL: /api/comments/:commentId
-  - Body:
-
-    ```json
-    {
-      "comment": "Editing a comment"
-    }
-    ```
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-      "user_id": 1,
-      "post_id": 1,
-      "comment": "Editing a comment"
-    }
-    ```
-
-- Error response: Couldn't find a post with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Post couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
-- Error Response: Body validation errors
-
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Validation error",
-      "statusCode": 400,
-      "errors": {
-        "comment": "Comment must be 2200 characters or less"
-      }
     }
     ```
 
@@ -1135,71 +1070,6 @@ Get all replies of a comment specified by its id
     {
       "message": "Comment couldn't be found",
       "statusCode": 404
-    }
-    ```
-
-### Edit a reply by Current User
-
-Edits a reply by id from current user.
-
-- Require Authentication: true
-- Require Authorization: Reply must belong to Current User
-- Request
-
-  - Method: PUT
-  - URL: /api/replies/:replyId
-  - Body:
-
-    ```json
-    {
-      "reply": "Editing a reply"
-    }
-    ```
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-      "user_id": 1,
-      "comment_id": 1,
-      "reply": "Editing a reply"
-    }
-    ```
-
-- Error response: Couldn't find a reply with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Reply couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
-- Error Response: Body validation errors
-
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Validation error",
-      "statusCode": 400,
-      "errors": {
-        "reply": "Reply must be 2200 characters or less"
-      }
     }
     ```
 
